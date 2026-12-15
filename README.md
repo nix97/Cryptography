@@ -41,7 +41,8 @@ Implementation of RSA algorithm using Pascal (text base/terminal).
 
 ## 4. Nix Cryptography(RSA)
 
-> Implementation of RSA algorithm using Lazarus 4.8 FPC 3.2.2.
+> Implementation of RSA algorithm using Lazarus 4.8 FPC 3.2.2.<br>
+on folder RSA_PrimeFactor.
 
 ### RSA :
 
