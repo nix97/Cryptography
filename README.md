@@ -63,7 +63,7 @@ c:integer\
 The public keys is (n,e)<br>
 The private key represent as (n,d) and p, q is secret also.
  
-### SLIMMING BRUTE FORCE :
+### SLIMMING BRUTE FORCE(to reveal Private key) :
 
  The idea is to find p first as one of the prime factors, then get q using q=n/p.\
 The method as follows :
