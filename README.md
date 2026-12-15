@@ -46,7 +46,7 @@ on folder RSA_PrimeFactor.
 
 ### RSA :
 
-> On the RSA as asymmetric cryptography uses two different keys, e as public key/encrypt key(not secret) & d as private key/decrypt key(secret).
+> On the cryptography, RSA algorithm as asymmetric cryptography uses two different keys, e as public key/encrypt key(not secret) & d as private key/decrypt key(secret).
 ### Formula:
 
 ### p . q = n ;
